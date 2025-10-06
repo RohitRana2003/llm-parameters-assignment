@@ -1,0 +1,10 @@
+experiment,prompt,parameters,output,notes
+repetition_control,Write 4 lines starting with the word AI.,"{'temperature': 0.8, 'max_tokens': 150}","A. When I say 'Gentlemen,' they mean 'In the morning I sit in my chair.' I've also added a couple of words of encouragement to this sentence.
+
+B. When I say 'Ain't nobody,' they mean 'I work very hard.' Well, we probably all work hard.
+
+C. When I say 'Ain't nobody,' they mean 'I work very hard.' Well, we probably all work hard.
+
+And these six are simply the most helpful, helpful and helpful sentences I've heard. I'm giving them to you for your enjoyment.
+
+And as I mentioned, they've been used across different generations. So what does it mean to say 'Ain",HuggingFace model using no_repeat_ngram_size=2 for repetition control
